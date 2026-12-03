@@ -1,7 +1,7 @@
 class Solution {
     public int mySqrt(int x) {
         long left=1;
-        long right=x;
+        long right=x/2;
         if(x==0){
             return 0;
         }
