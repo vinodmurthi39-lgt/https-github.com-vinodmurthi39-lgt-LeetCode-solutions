@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0162-find-peak-element) |
 | [0485-max-consecutive-ones](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sliding Window
 |  |
@@ -114,4 +116,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
