@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0075-sort-colors) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0162-find-peak-element) |
 | [0485-max-consecutive-ones](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0234-palindrome-linked-list) |
@@ -135,4 +137,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0901-online-stock-span) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vinodmurthi39-lgt/https-github.com-vinodmurthi39-lgt-LeetCode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
