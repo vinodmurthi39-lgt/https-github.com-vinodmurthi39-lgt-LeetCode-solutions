@@ -3,27 +3,20 @@ class Solution {
         
         int count=0;
         for(int i=0;i<s.length();i++){
-            for(int j=i;j<s.length();j++){
-                String sb=s.substring(i,j+1);
-                if(ispalindrome(sb)){
-                    count++;
-                }
-                
+            count +=ispalindrome(s,i,i);
+            count +=ispalindrome(s,i,i+1);
             }
-        }
+        
         return count;
     }
 
-  private boolean ispalindrome(String s){
-    int i=0;
-    int j=s.length()-1;
-    while(i<j){
-        if(s.charAt(i)!=s.charAt(j)){
-            return false;
-        }
-        i++;
-        j--;
-    }
-    return true;
+  private int ispalindrome(String s,int i,int j){
+    int count=0;
+   while(i>=0 && j<s.length() && s.charAt(i)==s.charAt(j) ){
+    i--;
+    j++;
+    count++;
+   }
+   return count;
   } 
 }
